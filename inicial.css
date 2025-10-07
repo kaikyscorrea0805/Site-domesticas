@@ -1,0 +1,734 @@
+/* Estilos gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f0f0f0;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('IMG/fundo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #6600ff;
+    color: white;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.auth-buttons {
+    text-align: right;
+}
+
+.auth-buttons button {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.login-btn {
+    background-color: #3498DB;
+    color: white;
+}
+
+.signup-btn {
+    background-color: #E74C3C;
+    color: white;
+}
+
+
+/* Estilos para o banner principal */
+.main-banner {
+    position: relative;
+    text-align: center;
+    color: white;
+    background-color: transparent; /* Garante que o fundo do banner é transparente */
+}
+
+.main-banner img {
+    width: 50%;
+    height: auto;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: black; /* Cor do texto */
+    background-color: #f0f0f0; /* Cor de fundo */
+    border: 2px solid black; /* Borda de 2px sólida preta */
+    padding: 20px; /* Preenchimento interno de 20px */
+    border-radius: 10px; /* Borda arredondada com raio de 10px */
+}
+
+.search-bar {
+    margin-top: 20px;
+    display: flex;
+}
+
+.search-bar input[type="text"],
+.search-bar input[type="datetime-local"] {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    flex: 1;
+}
+
+/* Estilo para o botão de pesquisar */
+.search-bar button {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #6600ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Estilo para o texto dentro do botão */
+.search-bar button:hover {
+    opacity: 0.8;
+}
+
+
+
+/* Estilos para seções */
+.how-it-works, .benefits, .testimonials, .newsletter {
+    padding: 20px;
+    text-align: center;
+}
+
+.steps {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.step {
+    max-width: 200px;
+}
+
+.benefits ul {
+    list-style: none;
+    padding: 0;
+}
+
+.testimonials .testimonial {
+    margin: 10px 0;
+}
+
+.newsletter input {
+    padding: 10px;
+    margin: 10px 0;
+}
+
+
+/* Estilos para o formulário de login */
+.login {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.login h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.login form {
+    display: flex;
+    flex-direction: column;
+}
+.login form label {
+    margin-bottom: 10px;
+}
+.login form input[type="email"],
+.login form input[type="password"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.login form button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+.login form button:hover {
+    background-color: #45a049;
+}
+.login form p {
+    margin-top: 10px;
+    text-align: center;
+}
+.login form a {
+    color: #007BFF;
+    text-decoration: none;
+}
+.login form a:hover {
+    text-decoration: underline;
+}
+
+
+/* Estilos para o formulário de cadastro */
+.signup {
+    max-width: 400px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.signup h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.signup form {
+    display: flex;
+    flex-direction: column;
+}
+
+.signup form label {
+    margin-bottom: 10px;
+}
+
+.signup form input[type="text"],
+.signup form input[type="email"],
+.signup form input[type="password"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.signup form button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.signup form button:hover {
+    background-color: #45a049;
+}
+
+.signup form label {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.signup form p {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.signup form a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.signup form a:hover {
+    text-decoration: underline;
+}
+
+
+/* Estilos para o formulário de contato */
+.contact {
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact form label {
+    margin-bottom: 10px;
+}
+
+.contact form input[type="text"],
+.contact form input[type="email"],
+.contact form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.contact form button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.contact form button:hover {
+    background-color: #45a049;
+}
+
+.contact h2 {
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* Estilos para a seção de Blog */
+section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+section h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+article {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+article h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+article p {
+    line-height: 1.6;
+}
+
+/* Estilos para os botões dentro da classe social-icons */
+.social-icons a:not(.social-icon) {
+    display: inline-block;
+    text-align: center;
+    padding: 5px 20px;
+    font-size: 16px;
+    background-color: #6600ff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none; /* Remove sublinhado dos links */
+    transition: background-color 0.3s; /* Transição suave da cor de fundo */
+    margin-top: 5px;
+}
+
+.social-icons a:not(.social-icon):hover {
+    background-color: #6600ff; /* Cor de fundo escura ao passar */
+}
+
+/* Estilos para a seção de Depoimentos */
+.testimonials {
+    background-color: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+}
+
+.testimonials h2 {
+    margin-bottom: 20px;
+}
+
+.testimonial {
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.testimonial p {
+    font-style: italic;
+}
+
+
+ /* Estilos para as imagens das redes sociais */
+.social-icon {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.social-icon img {
+    width: 30px; /* Tamanho das imagens das redes sociais */
+    height: auto; /* Altura automática*/
+}
+
+/* Estilos para a caixa de novidades */
+.newsletter {
+    background-color: #f2f2f2;
+    padding: 20px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/*email do blog*/
+.newsletter input[type="email"] {
+    width: 250px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+/*botão de se inscrever do blog*/
+.newsletter button {
+    padding: 10px 40px;
+    font-size: 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: #45a049; /* Cor de fundo verde escura ao passar */
+}
+
+.filters {
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.filters h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.filters label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+.filters label span {
+    margin-right: 10px;
+}
+
+.filters .stars, 
+.filters .price, 
+.filters .experience {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-right: 10px;
+    width: calc(100% - 60px);  /* Ajuste da largura para os campos */
+}
+
+.filters .experience + span {
+    margin-left: -10px; /* Alinha o texto ao lado do campo de entrada */
+}
+
+.filters input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.filters .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.filters .checkbox-group label {
+    width: 48%;
+    margin-bottom: 10px;
+}
+
+.filters .checkbox-group label:nth-child(2n) {
+    margin-left: 4%;
+}
+
+.filters button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.filters button:hover {
+    background-color: #0056b3;
+}
+
+.filters .price {
+    width: calc(100% - 20px);
+}
+
+.filters .price::before {
+    content: 'R$';
+    margin-right: 5px;
+}
+
+/* resultados das pesquisas*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.results {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.results h2 {
+    text-align: center;
+    color: #333;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    background-color: #f9f9f9;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.card div {
+    flex: 1;
+}
+
+.card h3 {
+    margin: 0;
+    color: #555;
+}
+
+.card p {
+    margin: 5px 0;
+    color: #777;
+}
+
+.card button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+    background-color: #0056b3;
+}
+
+/* user */ 
+.user-profile {
+    display: flex;
+    align-items: center;
+    margin-left: auto; /* Move para a direita */
+    padding: 10px;
+}
+
+.user-avatar img {
+    width: 40px; /* Tamanho da imagem do usuário */
+    height: 40px;
+    border-radius: 50%; /* Deixa a imagem redonda */
+    margin-right: 10px; /* Espaçamento à direita da imagem */
+}
+
+.user-name {
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+}
+
+
+/* agendamento */ 
+.booking-form {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form h1 {
+    text-align: center;
+    color: #333;
+}
+
+.booking-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.booking-form label {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.booking-form input[type="text"],
+.booking-form input[type="datetime-local"],
+.booking-form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.booking-form input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.booking-form button {
+    padding: 15px;
+    background-color: #6600ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.booking-form button:hover {
+    background-color: #6600ff;
+}
+
+/* perfil*/ 
+/* CSS para área de perfil */
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.profile-header div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.profile-header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+}
+
+.profile-header p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #777;
+}

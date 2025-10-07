@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanBooking - Login</title>
+    <link rel="stylesheet" href="inicial.css">
+</head>
+<body>
+    <header>
+        <div class="logo">CleanBooking</div>
+        <nav>
+            <ul>
+                <li><a href="inicial.html">Início</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="como-funciona.html">Como Funciona</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <button class="login-btn" onclick="window.location.href='login.html'">Login</button>
+            <button class="signup-btn" onclick="window.location.href='cadastro.html'">Cadastre-se</button>
+        </div>
+    </header>
+
+    <section class="login">
+        <h1>Login</h1>
+        <form id="login-form">
+            <label>
+                E-mail:
+                <input type="email" id="email" name="email" required>
+            </label>
+            <label>
+                Senha:
+                <input type="password" id="senha" name="senha" required>
+            </label>
+            <button type="submit" id="login-btn">Entrar</button>
+            <p><a href="esqueci.html">Esqueci minha senha</a></p>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2024 CleanBooking. Todos os direitos reservados.</p>
+    </footer>
+    <script src="inicial.js"></script>
+</body>
+</html>

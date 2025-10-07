@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanBooking - Resultados de Busca</title>
+    <link rel="stylesheet" href="inicial.css">
+</head>
+<body>
+    <header>
+        <div class="logo">CleanBooking</div>
+        <nav>
+            <ul>
+                <li><a href="inicial.html">Início</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="como-funciona.html">Como Funciona</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <button class="login-btn" onclick="window.location.href='login.html'">Login</button>
+            <button class="signup-btn" onclick="window.location.href='cadastro.html'">Cadastre-se</button>
+        </div>
+    </header>
+
+<section class="filters">
+    <h2>Filtros</h2>
+    <label>
+        <span>Até:</span>
+        <span>R$</span><input type="number" step="0.01" class="price" id="price" placeholder="0.00">
+        <span>reais</span>
+    </label>
+
+    <label>
+        <span>Experiência acima de:</span>
+        <input type="number" min="0" max="50" class="experience" id="experience">
+        <span>meses</span>
+    </label>
+
+    <div class="checkbox-group" id="service-filters">
+        <label><input type="checkbox" name="servico" value="Passar Roupa"> Passar Roupa</label>
+        <label><input type="checkbox" name="servico" value="Lavar Janelas"> Lavar Janelas</label>
+        <label><input type="checkbox" name="servico" value="Limpeza Geral"> Limpeza Geral</label>
+        <label><input type="checkbox" name="servico" value="Varrição e Passagem de Pano"> Varrição e Passagem de Pano</label>
+        <label><input type="checkbox" name="servico" value="Aspiração de Tapetes e Carpetes"> Aspiração de Tapetes e Carpetes</label>
+        <label><input type="checkbox" name="servico" value="Limpeza de Janelas"> Limpeza de Janelas</label>
+        <label><input type="checkbox" name="servico" value="Limpeza de Banheiros"> Limpeza de Banheiros</label>
+        <label><input type="checkbox" name="servico" value="Limpeza de Cozinhas"> Limpeza de Cozinhas</label>
+        <label><input type="checkbox" name="servico" value="Limpeza de Quartos"> Limpeza de Quartos</label>
+        <label><input type="checkbox" name="servico" value="Limpeza de Salas"> Limpeza de Salas</label>
+        <label><input type="checkbox" name="servico" value="Limpeza Pós-Obra"> Limpeza Pós-Obra</label>
+        <label><input type="checkbox" name="servico" value="Organização de Ambientes"> Organização de Ambientes</label>
+        <label><input type="checkbox" name="servico" value="Lavagem de Roupas"> Lavagem de Roupas</label>
+        <label><input type="checkbox" name="servico" value="Dobrar e Guardar Roupas"> Dobrar e Guardar Roupas</label>
+        <label><input type="checkbox" name="servico" value="Cuidado com Plantas"> Cuidado com Plantas</label>
+        <label><input type="checkbox" name="servico" value="Rega de Plantas"> Rega de Plantas</label>
+        <label><input type="checkbox" name="servico" value="Limpeza de Folhas e Adubação"> Limpeza de Folhas e Adubação</label>
+        <label><input type="checkbox" name="servico" value="Preparação de Refeições Simples"> Preparação de Refeições Simples</label>
+        <label><input type="checkbox" name="servico" value="Cuidado com Animais de Estimação"> Cuidado com Animais de Estimação</label>
+    </div>
+
+    <button id="filterButton">Filtrar</button>
+</section>
+    
+    <section class="results">
+        <h2>Resultados da Busca</h2>
+        <div class="card">
+            <img src="Perfil/diarista1.jpg" alt="Diarista 1">
+            <div>
+                <h3>Luiz Inacio Lula</h3>
+                <p class="rating">1.8 Estrelas</p>
+                <p class="price">R$ 250/hora</p>
+                <p class="experience">Experiência: 24 meses</p>
+                <p class="services">Serviços: Limpeza Geral, Passar Roupa</p>
+                <button onclick="window.location.href='perfil1.html'">Ver Perfil</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Perfil/diarista2.jpg" alt="Diarista 2">
+            <div>
+                <h3>Jair Messias Bolsonaro</h3>
+                <p class="rating">4.7 Estrelas</p>
+                <p class="price">R$ 150/hora</p>
+                <p class="experience">Experiência: 36 meses</p>
+                <p class="services">Serviços: Limpeza Geral, Lavar Janelas</p>
+                <button onclick="window.location.href='perfil2.html'">Ver Perfil</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Perfil/diarista3.jpg" alt="Diarista 3">
+            <div>
+                <h3>Ciro Ferreira Gomes</h3>
+                <p class="rating">5.0 Estrelas</p>
+                <p class="price">R$ 130/hora</p>
+                <p class="experience">Experiência: 48 meses</p>
+                <p class="services">Serviços: Limpeza Geral, Passar Roupa</p>
+                <button onclick="window.location.href='perfil3.html'">Ver Perfil</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Perfil/diarista4.jpg" alt="Diarista 4">
+            <div>
+                <h3>Maria Osmarina Marina</h3>
+                <p class="rating">4.3 Estrelas</p>
+                <p class="price">R$ 100/hora</p>
+                <p class="experience">Experiência: 12 meses</p>
+                <p class="services">Serviços: Limpeza Geral, Passar Roupa</p>
+                <button onclick="window.location.href='perfil4.html'">Ver Perfil</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Perfil/diarista5.jpg" alt="Diarista 5">
+            <div>
+                <h3>Pe. Kelmon Luís</h3>
+                <p class="rating">4.0 Estrelas</p>
+                <p class="price">R$ 80/hora</p>
+                <p class="experience">Experiência: 6 meses</p>
+                <p class="services">Serviços: Limpeza Geral, Passar Roupa</p>
+                <button onclick="window.location.href='perfil5.html'">Ver Perfil</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2024 CleanBooking. Todos os direitos reservados.</p>
+    </footer>   
+    <script src="filtros.js"></script>
+</body>
+</html>
